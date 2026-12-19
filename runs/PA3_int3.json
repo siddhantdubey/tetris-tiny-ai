@@ -1,0 +1,17 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "col_transitions",
+   "wells"
+  ],
+  "weights": [
+   -3,
+   -3,
+   -1
+  ]
+ },
+ "from": "results/cand_PA_nz3.json",
+ "bits": 3
+}

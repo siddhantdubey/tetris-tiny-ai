@@ -1,0 +1,16 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "holes",
+   "bumpiness",
+   "landing_height"
+  ],
+  "weights": [
+   -1000000.0,
+   -1000,
+   -1
+  ]
+ },
+ "rule": "fewest holes, then flattest, then lowest"
+}

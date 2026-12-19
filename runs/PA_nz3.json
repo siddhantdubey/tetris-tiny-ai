@@ -1,0 +1,38 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "eroded_cells",
+   "row_transitions",
+   "col_transitions",
+   "holes",
+   "wells",
+   "aggregate_height",
+   "bumpiness",
+   "lines",
+   "max_height",
+   "rows_with_holes"
+  ],
+  "weights": [
+   -0.6603685427688282,
+   0.0,
+   0.0,
+   -0.7676335493928614,
+   0.0,
+   -0.2929835708630071,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "dev_meanlog": 4.832609669406657,
+ "nonzero": 3,
+ "height": 7,
+ "cap": 5000,
+ "dev_seeds": 48,
+ "from": "runs/A2_all11.json",
+ "tag": "pruned+tuned"
+}

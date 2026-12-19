@@ -1,0 +1,56 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "eroded_cells",
+   "row_transitions",
+   "col_transitions",
+   "holes",
+   "wells",
+   "aggregate_height",
+   "bumpiness",
+   "lines",
+   "max_height",
+   "rows_with_holes"
+  ],
+  "weights": [
+   -0.1589975641323024,
+   0.02928905911286712,
+   -0.13834339224999948,
+   -0.6159143042390648,
+   -0.69880251251954,
+   -0.21770294682459584,
+   -0.038232437159963724,
+   -0.042476000919257635,
+   0.1866084249783144,
+   -0.039522359076990796,
+   -0.00155745492168587
+  ]
+ },
+ "dev_meanlog": 6.551075787079212,
+ "dev_median_lines": 902.5,
+ "gen": 30,
+ "height": 7,
+ "cap": 5000,
+ "args": {
+  "feats": "landing_height,eroded_cells,row_transitions,col_transitions,holes,wells,aggregate_height,bumpiness,lines,max_height,rows_with_holes",
+  "nh": 0,
+  "conv": 0,
+  "init": "runs/A_all11_s0.json",
+  "mask_from_init": false,
+  "only_out": false,
+  "rand_hidden": 0,
+  "sigma": 0.2,
+  "pop": 0,
+  "seeds": 16,
+  "height": 7,
+  "cap": 5000,
+  "minutes": 60.0,
+  "auto_height": 6,
+  "dev_every": 5,
+  "seed": 8,
+  "out": "runs/A2_all11.json"
+ },
+ "minutes": 1.7879775762557983
+}

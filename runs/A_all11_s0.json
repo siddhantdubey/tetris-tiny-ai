@@ -1,0 +1,52 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "eroded_cells",
+   "row_transitions",
+   "col_transitions",
+   "holes",
+   "wells",
+   "aggregate_height",
+   "bumpiness",
+   "lines",
+   "max_height",
+   "rows_with_holes"
+  ],
+  "weights": [
+   -0.15644952441309254,
+   -0.04798920479583548,
+   -0.1269294266214551,
+   -0.10131436985982692,
+   -0.945645333260147,
+   -0.14906856049174194,
+   -0.03071015320193471,
+   -0.015366290328109126,
+   0.0873450747239908,
+   -0.04337638088776314,
+   -0.14031557547922813
+  ]
+ },
+ "dev_meanlog": 8.045141558875244,
+ "dev_median_lines": 4338.5,
+ "gen": 35,
+ "height": 8,
+ "cap": 20000,
+ "args": {
+  "feats": "landing_height,eroded_cells,row_transitions,col_transitions,holes,wells,aggregate_height,bumpiness,lines,max_height,rows_with_holes",
+  "nh": 0,
+  "init": "",
+  "mask_from_init": false,
+  "sigma": 0.5,
+  "pop": 0,
+  "seeds": 24,
+  "height": 8,
+  "cap": 20000,
+  "minutes": 40.0,
+  "dev_every": 5,
+  "seed": 0,
+  "out": "runs/A_all11_s0.json"
+ },
+ "minutes": 2.6094720443089803
+}

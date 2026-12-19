@@ -1,0 +1,18 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "col_transitions",
+   "wells"
+  ],
+  "weights": [
+   -440,
+   -511,
+   -195
+  ]
+ },
+ "from": "results/cand_PA_nz3.json",
+ "bits": 10,
+ "note": "10-bit integers; identical placements to PA_nz3 on 10 dev seeds x 20,000 pieces"
+}

@@ -1,0 +1,12 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height"
+  ],
+  "weights": [
+   -1
+  ]
+ },
+ "rule": "place the piece as low as possible"
+}

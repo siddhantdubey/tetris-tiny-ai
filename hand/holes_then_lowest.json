@@ -1,0 +1,14 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "holes",
+   "max_height"
+  ],
+  "weights": [
+   -1000,
+   -1
+  ]
+ },
+ "rule": "fewest holes, then lowest stack"
+}

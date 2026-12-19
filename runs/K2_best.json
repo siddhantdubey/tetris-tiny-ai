@@ -1,0 +1,14 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "bumpiness",
+   "rows_with_holes"
+  ],
+  "weights": [
+   -0.15643446504023104,
+   -0.9876883405951377
+  ]
+ },
+ "from": "scan_k2_fine.py"
+}

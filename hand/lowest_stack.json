@@ -1,0 +1,12 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "max_height"
+  ],
+  "weights": [
+   -1
+  ]
+ },
+ "rule": "place where the stack's tallest column stays lowest"
+}

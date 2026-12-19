@@ -1,0 +1,33 @@
+{
+ "claim": "This AI is 3 numbers. It cleared 100,000 lines without topping out on 100 of 100 held-out games (test seeds 200,000-200,099).",
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "landing_height",
+   "col_transitions",
+   "wells"
+  ],
+  "weights": [
+   -440,
+   -511,
+   -195
+  ]
+ },
+ "how_it_plays": "For each piece, score every legal (orientation, column) placement as -440*landing_height - 511*col_transitions - 195*wells on the resulting board (definitions in GAME.md); take the highest; ties go to the first in enumeration order.",
+ "format": "three signed 10-bit integers (30 bits, 4 bytes); no scale needed, the argmax is scale-free",
+ "float_version": {
+  "features": [
+   "landing_height",
+   "col_transitions",
+   "wells"
+  ],
+  "weights": [
+   -0.6603685427688282,
+   -0.7676335493928614,
+   -0.2929835708630071
+  ],
+  "note": "pruned + CMA-ES-retuned float weights; the integers above play identically on 10 dev seeds x 20,000 pieces and both passed test 100/100"
+ },
+ "caveat": "The three board measurements are hand-written code (track A). The AI is the three weights.",
+ "results": "see LADDER.csv and results/evals.jsonl"
+}

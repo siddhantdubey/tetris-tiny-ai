@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runs/*
+!runs/A_all11_s0.json
+!runs/A2_all11.json
+!runs/PA_nz*.json
+!runs/PA3_int*.json
+!runs/eltetris.json
+!runs/K2_best.json
+!runs/C10_snap2.json
+*.log
+*.mp4
+!media/*.mp4

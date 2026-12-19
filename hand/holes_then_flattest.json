@@ -1,0 +1,14 @@
+{
+ "policy": {
+  "kind": "lin",
+  "features": [
+   "holes",
+   "bumpiness"
+  ],
+  "weights": [
+   -1000,
+   -1
+  ]
+ },
+ "rule": "fewest holes, then flattest surface"
+}
